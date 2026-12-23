@@ -1,4 +1,4 @@
-﻿# SA1 DLC Editor 0.1
+# SA1 DLC Editor 0.1
 
 **English** | [Español](#español)
 
@@ -7,6 +7,8 @@ developed with the help of Claude (Anthropic).
 
 Browse the game's maps in 3D with their textures, place, rotate and edit DLC objects, edit messages, sounds and
 embedded assets, and export the `.VMS` + `.VMI` pair that a Dreamcast (or an emulator VMU) can use.
+
+<img width="1905" height="1023" alt="SAEDIT2" src="https://github.com/user-attachments/assets/e0347e95-7aa6-45ea-a0f0-6db9b1e4bafe" />
 
 ## What it is
 The old DLC tools show raw coordinates, which makes it hard to know where an object ends up. This editor shows the real map
@@ -45,6 +47,8 @@ Release folder for Windows (no .NET needed to run it):
     dotnet publish src/SA1DLC.App -c Release -r win-x64 --self-contained true -o publish/win-x64
 
 On Linux install fontconfig, a GL driver and `libopenal`. The 3D view needs OpenGL 3.3.
+
+<img width="1909" height="1024" alt="SAEDIT1" src="https://github.com/user-attachments/assets/58569740-8f2d-44c8-b2c8-56bf85e8bb60" />
 
 ## How to use
 1. **First start:** choose your Sonic Adventure Dreamcast data: an extracted folder (`1ST_READ.BIN`, `SONICADV\...`) or the
