@@ -1,0 +1,475 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype"><value>text/microsoft-resx</value></resheader>
+  <resheader name="version"><value>2.0</value></resheader>
+  <resheader name="reader"><value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <resheader name="writer"><value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value></resheader>
+  <data name="App.Title" xml:space="preserve"><value>Editor de DLC de SA1</value></data>
+  <data name="Menu.File" xml:space="preserve"><value>_Archivo</value></data>
+  <data name="Menu.New" xml:space="preserve"><value>_Nuevo DLC</value></data>
+  <data name="Menu.Open" xml:space="preserve"><value>_Abrir DLC...</value></data>
+  <data name="Menu.Settings" xml:space="preserve"><value>_Ajustes...</value></data>
+  <data name="Menu.Exit" xml:space="preserve"><value>_Salir</value></data>
+  <data name="Menu.View" xml:space="preserve"><value>_Ver</value></data>
+  <data name="Menu.Textures" xml:space="preserve"><value>_Texturas</value></data>
+  <data name="Menu.Culling" xml:space="preserve"><value>_Ocultar caras traseras</value></data>
+  <data name="Maps.Header" xml:space="preserve"><value>Mapas</value></data>
+  <data name="Maps.ActionStages" xml:space="preserve"><value>Fases de acción</value></data>
+  <data name="Maps.AdventureFields" xml:space="preserve"><value>Campos de aventura</value></data>
+  <data name="Maps.Checking" xml:space="preserve"><value>Comprobando mapas...</value></data>
+  <data name="Dlc.None" xml:space="preserve"><value>Sin DLC cargado (solo explorar mapas)</value></data>
+  <data name="Dlc.Loaded" xml:space="preserve"><value>DLC: {0} ({1} objetos)</value></data>
+  <data name="Dlc.NewTitle" xml:space="preserve"><value>Nuevo DLC</value></data>
+  <data name="Dlc.OpenFailed" xml:space="preserve"><value>No se pudo abrir el DLC: {0}</value></data>
+  <data name="Dlc.OpenTitle" xml:space="preserve"><value>Abrir DLC</value></data>
+  <data name="Dlc.FileType" xml:space="preserve"><value>Archivo VMS de Dreamcast</value></data>
+  <data name="Setup.Title" xml:space="preserve"><value>Carpeta de datos del juego</value></data>
+  <data name="Setup.Intro" xml:space="preserve"><value>Elige la carpeta con los archivos extraídos de Sonic Adventure (Dreamcast): 1ST_READ.BIN y la carpeta SONICADV. El editor lee estos archivos directamente y nunca los modifica.</value></data>
+  <data name="Setup.Browse" xml:space="preserve"><value>Examinar...</value></data>
+  <data name="Setup.Continue" xml:space="preserve"><value>Continuar</value></data>
+  <data name="Setup.Exit" xml:space="preserve"><value>Salir</value></data>
+  <data name="Setup.Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Setup.PickTitle" xml:space="preserve"><value>Elige la carpeta de datos del juego</value></data>
+  <data name="Setup.Language" xml:space="preserve"><value>Idioma (se aplica al reiniciar)</value></data>
+  <data name="Setup.Suggestion" xml:space="preserve"><value>Carpeta sugerida encontrada: {0}</value></data>
+  <data name="Setup.Empty" xml:space="preserve"><value>No hay carpeta seleccionada.</value></data>
+  <data name="Setup.UnknownWarn" xml:space="preserve"><value>Esta versión no es compatible con certeza. Es posible que algunos mapas no carguen.</value></data>
+  <data name="Status.Ready" xml:space="preserve"><value>Listo</value></data>
+  <data name="Status.Loading" xml:space="preserve"><value>Cargando {0}...</value></data>
+  <data name="Status.Loaded" xml:space="preserve"><value>{0}: {1} triángulos, {2} texturas</value></data>
+  <data name="Status.LoadFailed" xml:space="preserve"><value>No se pudo cargar {0}: {1}</value></data>
+  <data name="Status.Camera" xml:space="preserve"><value>Cámara {0:0} {1:0} {2:0}   velocidad {3:0}</value></data>
+  <data name="Status.Version" xml:space="preserve"><value>Juego: {0}</value></data>
+  <data name="Status.GlFailed" xml:space="preserve"><value>Falló OpenGL: {0}</value></data>
+  <data name="Viewport.Help" xml:space="preserve"><value>Arrastrar izq.: mover el mapa / deslizar un objeto   Arrastrar der.: orbitar   Rueda: zoom al cursor   WASD/QE: volar   F: enfocar   F12: todos los controles</value></data>
+  <data name="Viewport.NoMap" xml:space="preserve"><value>Elige un mapa a la izquierda.</value></data>
+  <data name="Dialog.Ok" xml:space="preserve"><value>Aceptar</value></data>
+  <data name="Menu.Save" xml:space="preserve"><value>_Guardar</value></data>
+  <data name="Menu.SaveAs" xml:space="preserve"><value>Guardar _como...</value></data>
+  <data name="Menu.Edit" xml:space="preserve"><value>_Editar</value></data>
+  <data name="Menu.Undo" xml:space="preserve"><value>Deshacer</value></data>
+  <data name="Menu.Redo" xml:space="preserve"><value>Rehacer</value></data>
+  <data name="Menu.Delete" xml:space="preserve"><value>_Eliminar objeto</value></data>
+  <data name="Menu.AddAtCursor" xml:space="preserve"><value>_Añadir objeto en el cursor</value></data>
+  <data name="Menu.ShowDlc" xml:space="preserve"><value>Mostrar objetos del DLC</value></data>
+  <data name="Menu.Animate" xml:space="preserve"><value>_Animar rotación</value></data>
+  <data name="Menu.Snap" xml:space="preserve"><value>Ajustar al suelo</value></data>
+  <data name="Toolbar.Add" xml:space="preserve"><value>Añadir:</value></data>
+  <data name="Toolbar.AddButton" xml:space="preserve"><value>Añadir</value></data>
+  <data name="Toolbar.Delete" xml:space="preserve"><value>Eliminar</value></data>
+  <data name="Objects.Header" xml:space="preserve"><value>Objetos del DLC (gris = otros mapas, doble clic para ir)</value></data>
+  <data name="Objects.ActLabel" xml:space="preserve"><value>Acto {0}</value></data>
+  <data name="Maps.NoGeometry" xml:space="preserve"><value>Niveles del DLC sin datos de mapa</value></data>
+  <data name="Viewport.NoGeometry" xml:space="preserve"><value>No hay geometría de mapa para este nivel. Los objetos del DLC se muestran sobre un fondo vacío.</value></data>
+  <data name="Status.NoGeometry" xml:space="preserve"><value>{0}: sin geometría de mapa</value></data>
+  <data name="Status.PlaceArmed" xml:space="preserve"><value>Modo colocación: clic izquierdo coloca el objeto (repite para colocar más). Esc o clic derecho para terminar.</value></data>
+  <data name="Status.PlaceCancelled" xml:space="preserve"><value>Colocación cancelada.</value></data>
+  <data name="Status.PlaceMissed" xml:space="preserve"><value>El clic no tocó el mapa: el objeto se colocó a 200 unidades delante de la cámara.</value></data>
+  <data name="Status.NoMapForAdd" xml:space="preserve"><value>Elige primero un mapa: los objetos se añaden al mapa que se está viendo.</value></data>
+  <data name="Status.NoDocument" xml:space="preserve"><value>Crea o abre primero un DLC (Archivo &gt; Nuevo DLC / Abrir DLC).</value></data>
+  <data name="Status.NewDlc" xml:space="preserve"><value>Nuevo DLC vacío creado.</value></data>
+  <data name="Status.OpenedDlc" xml:space="preserve"><value>Abierto {0}</value></data>
+  <data name="Status.SavedDlc" xml:space="preserve"><value>Guardado {0}</value></data>
+  <data name="Dlc.SaveTitle" xml:space="preserve"><value>Guardar DLC</value></data>
+  <data name="Dlc.SaveFailed" xml:space="preserve"><value>No se pudo guardar el DLC: {0}</value></data>
+  <data name="Dlc.UnsavedTitle" xml:space="preserve"><value>Cambios sin guardar</value></data>
+  <data name="Dlc.UnsavedText" xml:space="preserve"><value>El DLC tiene cambios sin guardar. ¿Descartarlos?</value></data>
+  <data name="Dialog.Yes" xml:space="preserve"><value>Sí</value></data>
+  <data name="Dialog.No" xml:space="preserve"><value>No</value></data>
+  <data name="Preset.None" xml:space="preserve"><value>Sin preajuste</value></data>
+  <data name="Preset.Solid" xml:space="preserve"><value>Sólido</value></data>
+  <data name="Preset.Sound" xml:space="preserve"><value>Reproduce un sonido</value></data>
+  <data name="Preset.Message" xml:space="preserve"><value>Muestra un mensaje</value></data>
+  <data name="Preset.Warp" xml:space="preserve"><value>Teletransporte</value></data>
+  <data name="Preset.Collectible" xml:space="preserve"><value>Coleccionable</value></data>
+  <data name="Preset.Timer" xml:space="preserve"><value>Temporizador</value></data>
+  <data name="Preset.Challenge" xml:space="preserve"><value>Desafío</value></data>
+  <data name="Lang.Japanese" xml:space="preserve"><value>Japonés</value></data>
+  <data name="Lang.English" xml:space="preserve"><value>Inglés</value></data>
+  <data name="Lang.French" xml:space="preserve"><value>Francés</value></data>
+  <data name="Lang.Spanish" xml:space="preserve"><value>Español</value></data>
+  <data name="Lang.German" xml:space="preserve"><value>Alemán</value></data>
+  <data name="Insp.GoToMap" xml:space="preserve"><value>Ir al mapa de este objeto</value></data>
+  <data name="Insp.Placement" xml:space="preserve"><value>Ubicación</value></data>
+  <data name="Insp.Level" xml:space="preserve"><value>Nivel</value></data>
+  <data name="Insp.Act" xml:space="preserve"><value>Acto / zona</value></data>
+  <data name="Insp.Type" xml:space="preserve"><value>Tipo</value></data>
+  <data name="Insp.TypeModel" xml:space="preserve"><value>Modelo</value></data>
+  <data name="Insp.TypeSprite" xml:space="preserve"><value>Sprite</value></data>
+  <data name="Insp.TypeInvisible" xml:space="preserve"><value>Disparador invisible</value></data>
+  <data name="Insp.Position" xml:space="preserve"><value>Posición X, Y, Z (unidades del juego)</value></data>
+  <data name="Insp.Rotation" xml:space="preserve"><value>Rotación X, Y, Z (BAMS, 65536 = 360°)</value></data>
+  <data name="Insp.Scale" xml:space="preserve"><value>Escala X, Y, Z (décimas, 10 = 1.0)</value></data>
+  <data name="Insp.RotSpeed" xml:space="preserve"><value>Velocidad de rotación X, Y, Z</value></data>
+  <data name="Insp.Texture" xml:space="preserve"><value>Textura</value></data>
+  <data name="Insp.NoTexture" xml:space="preserve"><value>Sin textura disponible</value></data>
+  <data name="Insp.Behaviour" xml:space="preserve"><value>Comportamiento</value></data>
+  <data name="Insp.Flag.Solid" xml:space="preserve"><value>Sólido (colisión)</value></data>
+  <data name="Insp.Flag.Sound" xml:space="preserve"><value>Reproducir sonido</value></data>
+  <data name="Insp.Flag.Message" xml:space="preserve"><value>Mostrar mensaje</value></data>
+  <data name="Insp.Flag.CollisionOnly" xml:space="preserve"><value>Solo colisión (sin acciones)</value></data>
+  <data name="Insp.Flag.Warp" xml:space="preserve"><value>Teletransportar a otro nivel</value></data>
+  <data name="Insp.Flag.Collectible" xml:space="preserve"><value>Coleccionable</value></data>
+  <data name="Insp.Flag.Timer" xml:space="preserve"><value>Temporizador</value></data>
+  <data name="Insp.Flag.Challenge" xml:space="preserve"><value>Desafío</value></data>
+  <data name="Insp.InternalId" xml:space="preserve"><value>ID interno (coleccionable) / cantidad (temporizador) / tiempo en 10 s (desafío)</value></data>
+  <data name="Insp.Trigger" xml:space="preserve"><value>Distancia de activación</value></data>
+  <data name="Insp.MessageHeader" xml:space="preserve"><value>Mensaje</value></data>
+  <data name="Insp.MessageIndex" xml:space="preserve"><value>Índice de mensaje (0-15)</value></data>
+  <data name="Insp.WarpTarget" xml:space="preserve"><value>Destino del teletransporte</value></data>
+  <data name="Insp.WarpLevel" xml:space="preserve"><value>Nivel de destino</value></data>
+  <data name="Insp.WarpAct" xml:space="preserve"><value>Acto de destino</value></data>
+  <data name="Insp.SoundHeader" xml:space="preserve"><value>Sonido</value></data>
+  <data name="Insp.SoundBank" xml:space="preserve"><value>Banco de sonido</value></data>
+  <data name="Insp.SoundId" xml:space="preserve"><value>ID de sonido</value></data>
+  <data name="Insp.Advanced" xml:space="preserve"><value>Avanzado (campos desconocidos y sin procesar)</value></data>
+  <data name="Insp.RawType" xml:space="preserve"><value>Byte de tipo sin procesar</value></data>
+  <data name="Insp.Unknown3" xml:space="preserve"><value>Byte desconocido (offset 13 del registro)</value></data>
+  <data name="Insp.RawByte16" xml:space="preserve"><value>Byte 16 (nivel de warp / banco de sonido)</value></data>
+  <data name="Insp.RawByte17" xml:space="preserve"><value>Byte 17 (acto de warp / ID de sonido)</value></data>
+  <data name="Insp.RawFlags" xml:space="preserve"><value>Bits de flags 0-7 (desconocidos o sin uso)</value></data>
+  <data name="Insp.FlagBit" xml:space="preserve"><value>Bit {0}</value></data>
+  <data name="Insp.NoDocument" xml:space="preserve"><value>Crea o abre un DLC para ver y editar sus objetos.</value></data>
+  <data name="Insp.NoSelection" xml:space="preserve"><value>Haz clic en un objeto del visor o de la lista para ver todas sus propiedades.</value></data>
+  <data name="Insp.InfoText" xml:space="preserve"><value>Información del DLC
+Título: {0}
+Descripción: {1}
+Nombre de aplicación: {2}
+Identificador: {3}
+Personajes: {4}
+Región: {5}
+Objetos: {6}
+Archivo de texturas: {7} bytes
+Modelo (comprimido): {8} bytes
+Banco de sonido: {9} bytes
+Ranuras de mensaje: {10}</value></data>
+  <data name="Insp.OutOfRange" xml:space="preserve"><value>(índice fuera de rango)</value></data>
+  <data name="Insp.Empty" xml:space="preserve"><value>(vacío)</value></data>
+  <data name="Menu.Export" xml:space="preserve"><value>_Exportar VMS + VMI...</value></data>
+  <data name="Menu.Tools" xml:space="preserve"><value>_Herramientas</value></data>
+  <data name="Menu.RunFlycast" xml:space="preserve"><value>_Ejecutar en Flycast</value></data>
+  <data name="Menu.FlycastSettings" xml:space="preserve"><value>Ajustes de _Flycast...</value></data>
+  <data name="Cam.Fly" xml:space="preserve"><value>Cámara libre</value></data>
+  <data name="Cam.Character" xml:space="preserve"><value>Vista de personaje (cámara de seguimiento)</value></data>
+  <data name="Cam.CharacterMenu" xml:space="preserve"><value>Personaje de referencia (altura en unidades)</value></data>
+  <data name="Cam.PlaceAtObject" xml:space="preserve"><value>Colocar personaje en el objeto seleccionado</value></data>
+  <data name="Cam.PlaceAtCenter" xml:space="preserve"><value>Colocar personaje en el centro del mapa</value></data>
+  <data name="Viewport.Help.Fly" xml:space="preserve"><value>Cámara libre. Clic izquierdo selecciona; arrastrar con el izquierdo sobre un objeto lo desliza por el suelo (Mayús mantiene su altura); arrastrar sobre el mapa mueve el mapa. Arrastrar con el derecho orbita alrededor del punto bajo el cursor; un clic derecho sin mover abre el menú del objeto. El botón central desplaza, la rueda hace zoom hacia el cursor y el doble clic vuela a un punto. WASD/QE o las flechas vuelan (Mayús rápido, Ctrl lento), [ y ] cambian la velocidad. F enfoca la selección, Fin la deja caer al suelo y G / R cambian el gizmo entre mover y anillos de rotación. F12 muestra todos los controles.</value></data>
+  <data name="Viewport.Help.Character" xml:space="preserve"><value>Vista de personaje: WASD mueve al personaje (Mayús corre, Ctrl despacio), arrastrar con el derecho gira la cámara, la rueda cambia la distancia, F pone al personaje en el objeto seleccionado, Ctrl+clic coloca al personaje. F12 muestra todos los controles.</value></data>
+  <data name="Tab.Object" xml:space="preserve"><value>Objeto</value></data>
+  <data name="Tab.Messages" xml:space="preserve"><value>Mensajes</value></data>
+  <data name="Tab.Sound" xml:space="preserve"><value>Sonido</value></data>
+  <data name="Tab.Settings" xml:space="preserve"><value>DLC</value></data>
+  <data name="Msg.Header" xml:space="preserve"><value>Mensajes</value></data>
+  <data name="Msg.Limits" xml:space="preserve"><value>Los mensajes en japonés admiten 32 caracteres, los demás idiomas 64 bytes. El texto más largo se corta al guardar.</value></data>
+  <data name="Msg.Slot" xml:space="preserve"><value>Ranura de mensaje</value></data>
+  <data name="Msg.SlotItem" xml:space="preserve"><value>Mensaje {0}</value></data>
+  <data name="Msg.UsedBy" xml:space="preserve"><value>Usado por {0} objeto(s) con la marca de mensaje.</value></data>
+  <data name="Msg.Counter" xml:space="preserve"><value>{0} caracteres, {1} bytes de 64</value></data>
+  <data name="Msg.CounterJp" xml:space="preserve"><value>{0} caracteres de 32, {1} bytes de 64</value></data>
+  <data name="Msg.TooLong" xml:space="preserve"><value>Demasiado largo: se cortará.</value></data>
+  <data name="Msg.EscapeHelp" xml:space="preserve"><value>Un texto que empieza con un tabulador conserva sus tabuladores y saltos de línea en el archivo (se guardan como t/n en japonés y ~/@ en los demás).</value></data>
+  <data name="Snd.Header" xml:space="preserve"><value>Banco de sonido incluido (MLT)</value></data>
+  <data name="Snd.NoSound" xml:space="preserve"><value>Este DLC no tiene banco de sonido.</value></data>
+  <data name="Snd.Summary" xml:space="preserve"><value>{0} entradas, {1} bytes.</value></data>
+  <data name="Snd.Invalid" xml:space="preserve"><value>La sección de sonido no es un MLT válido: {0}</value></data>
+  <data name="Snd.Objects" xml:space="preserve"><value>Objetos con sonido</value></data>
+  <data name="Snd.NoObjects" xml:space="preserve"><value>Ningún objeto tiene la marca de sonido.</value></data>
+  <data name="Snd.ObjectLine" xml:space="preserve"><value>#{0} ({1}): banco {2}, sonido {3} - {4}</value></data>
+  <data name="Snd.BankFound" xml:space="preserve"><value>el banco está en el MLT del DLC</value></data>
+  <data name="Snd.BankMissing" xml:space="preserve"><value>el banco no está en el MLT del DLC</value></data>
+  <data name="Snd.Stage" xml:space="preserve"><value>Música de fondo del mapa actual</value></data>
+  <data name="Snd.StageLine" xml:space="preserve"><value>{0}: {1} ({2})</value></data>
+  <data name="Snd.TrackMissing" xml:space="preserve"><value>no está en los datos del juego</value></data>
+  <data name="Snd.TrackInfo" xml:space="preserve"><value>{0} entradas, {1} bytes</value></data>
+  <data name="Snd.NoStage" xml:space="preserve"><value>No hay pista asociada a este mapa.</value></data>
+  <data name="Set.Header" xml:space="preserve"><value>Ajustes del DLC</value></data>
+  <data name="Set.Title" xml:space="preserve"><value>Título (16 caracteres)</value></data>
+  <data name="Set.Description" xml:space="preserve"><value>Descripción (32 caracteres)</value></data>
+  <data name="Set.AppName" xml:space="preserve"><value>Autor / nombre de aplicación (16)</value></data>
+  <data name="Set.App" xml:space="preserve"><value>Autor</value></data>
+  <data name="Set.Id" xml:space="preserve"><value>ID del DLC (también el nombre en la VMU, SONICADV_nnn)</value></data>
+  <data name="Set.Characters" xml:space="preserve"><value>Personajes que pueden usarlo</value></data>
+  <data name="Set.Region" xml:space="preserve"><value>Bloqueo de región</value></data>
+  <data name="Region.All" xml:space="preserve"><value>Todas las regiones (todas las versiones)</value></data>
+  <data name="Region.Japan" xml:space="preserve"><value>Japón (JP e International)</value></data>
+  <data name="Region.US" xml:space="preserve"><value>Todas menos Europa</value></data>
+  <data name="Region.Europe" xml:space="preserve"><value>Solo Europa</value></data>
+  <data name="Region.Disabled" xml:space="preserve"><value>Sin comprobación de región (todas las versiones)</value></data>
+  <data name="Set.Icon" xml:space="preserve"><value>Icono</value></data>
+  <data name="Set.ImportIcon" xml:space="preserve"><value>Importar PNG...</value></data>
+  <data name="Set.IconHelp" xml:space="preserve"><value>Cualquier PNG se reduce a 32x32 y 16 colores.</value></data>
+  <data name="Set.IconImported" xml:space="preserve"><value>Icono importado de una imagen de {0}x{1}.</value></data>
+  <data name="Set.Sections" xml:space="preserve"><value>Datos incluidos</value></data>
+  <data name="Set.SectionInfo" xml:space="preserve"><value>Texturas: {0} bytes. Sonido: {1} bytes. Modelo: {2} bytes.</value></data>
+  <data name="Set.Textures" xml:space="preserve"><value>Texturas</value></data>
+  <data name="Set.Textures.Import" xml:space="preserve"><value>Importar PVM...</value></data>
+  <data name="Set.Textures.Export" xml:space="preserve"><value>Exportar PVM...</value></data>
+  <data name="Set.Sound" xml:space="preserve"><value>Banco de sonido</value></data>
+  <data name="Set.Sound.Import" xml:space="preserve"><value>Importar MLT...</value></data>
+  <data name="Set.Sound.Export" xml:space="preserve"><value>Exportar MLT...</value></data>
+  <data name="Set.Clear" xml:space="preserve"><value>Quitar</value></data>
+  <data name="Set.ModelNote" xml:space="preserve"><value>Importa o cambia el modelo único del DLC en la pestaña Assets. Todos los objetos Modelo lo comparten.</value></data>
+  <data name="Set.Imported" xml:space="preserve"><value>Importado {0} ({1} bytes).</value></data>
+  <data name="Set.ImportFailed" xml:space="preserve"><value>Falló la importación: {0}</value></data>
+  <data name="Set.Exported" xml:space="preserve"><value>Guardado {0}.</value></data>
+  <data name="Set.NothingToExport" xml:space="preserve"><value>No hay nada que exportar.</value></data>
+  <data name="Dlc.AnyFileType" xml:space="preserve"><value>Proyecto DLC o VMS/VMI</value></data>
+  <data name="Dlc.ProjectType" xml:space="preserve"><value>Proyecto de DLC (.sadlc)</value></data>
+  <data name="Export.Title" xml:space="preserve"><value>Exportar VMS + VMI</value></data>
+  <data name="Export.Ok" xml:space="preserve"><value>Exportados {0} y {1}. Se releyeron los archivos y coinciden con el proyecto.</value></data>
+  <data name="Export.Problems" xml:space="preserve"><value>La exportación terminó pero la comprobación encontró problemas:
+{0}</value></data>
+  <data name="Flycast.Title" xml:space="preserve"><value>Ajustes de Flycast</value></data>
+  <data name="Flycast.Help" xml:space="preserve"><value>Flycast se inicia con la imagen de abajo. Pon antes el DLC en la VMU emulada (Herramientas > Inyectar el DLC actual en una VMU).</value></data>
+  <data name="Flycast.Exe" xml:space="preserve"><value>Ejecutable de Flycast</value></data>
+  <data name="Flycast.Image" xml:space="preserve"><value>Imagen del juego (.gdi)</value></data>
+  <data name="Flycast.Started" xml:space="preserve"><value>Iniciado: {0}</value></data>
+  <data name="Setup.GdiHelp" xml:space="preserve"><value>O elige una imagen de disco (.gdi); sus archivos se extraen a una carpeta gestionada por la aplicación.</value></data>
+  <data name="Setup.PickGdi" xml:space="preserve"><value>Imagen de disco (.gdi)...</value></data>
+  <data name="Setup.GdiType" xml:space="preserve"><value>Imagen GDI de Dreamcast</value></data>
+  <data name="Setup.Extracting" xml:space="preserve"><value>Extrayendo a {0}...</value></data>
+  <data name="Setup.ExtractingFile" xml:space="preserve"><value>{0} ({1} de {2} archivos)</value></data>
+  <data name="Setup.ExtractDone" xml:space="preserve"><value>Extraídos {0} archivos ({1} MB).</value></data>
+  <data name="Setup.ExtractSkipped" xml:space="preserve"><value>{0} archivos no se pudieron leer de la imagen.</value></data>
+  <data name="Setup.ExtractCancelled" xml:space="preserve"><value>Extracción cancelada.</value></data>
+  <data name="Setup.ExtractFailed" xml:space="preserve"><value>No se pudo extraer la imagen: {0}</value></data>
+  <data name="Assets.ModelInfo" xml:space="preserve"><value>Modelo: {0} bytes comprimido, {1} triángulos. Se dibuja en cada objeto de tipo modelo; selecciona uno para verlo con texturas.</value></data>
+  <data name="Assets.ExportModel" xml:space="preserve"><value>Exportar modelo (PRS)...</value></data>
+  <data name="Tab.Assets" xml:space="preserve"><value>Recursos</value></data>
+  <data name="Assets.NoTextures" xml:space="preserve"><value>Sin texturas.</value></data>
+  <data name="Assets.Textures" xml:space="preserve"><value>Texturas del DLC</value></data>
+  <data name="Assets.ExportAll" xml:space="preserve"><value>Exportar todas como PNG...</value></data>
+  <data name="Assets.Model" xml:space="preserve"><value>Modelo</value></data>
+  <data name="Assets.NoModel" xml:space="preserve"><value>Sin modelo.</value></data>
+  <data name="Assets.ExportedMany" xml:space="preserve"><value>Guardados {0} PNG en {1}.</value></data>
+  <data name="Assets.ModelFailed" xml:space="preserve"><value>No se pudo leer el modelo: {0}</value></data>
+  <data name="Blocks.Text" xml:space="preserve"><value>DLC: {0} bloques (VMU {1}, libres después: {2})</value></data>
+  <data name="Blocks.Part.Headerandicon" xml:space="preserve"><value>Cabecera e icono</value></data>
+  <data name="Blocks.Part.Objects" xml:space="preserve"><value>Objetos</value></data>
+  <data name="Blocks.Part.Messages" xml:space="preserve"><value>Mensajes</value></data>
+  <data name="Blocks.Part.Textures" xml:space="preserve"><value>Texturas</value></data>
+  <data name="Blocks.Part.Sound" xml:space="preserve"><value>Sonido</value></data>
+  <data name="Blocks.Part.Model" xml:space="preserve"><value>Modelo</value></data>
+  <data name="Blocks.Over" xml:space="preserve"><value>Supera los 200 bloques de una VMU: no se puede guardar.</value></data>
+  <data name="Blocks.Large" xml:space="preserve"><value>Mayor que cualquier muestra oficial (88 bloques): no probado en el juego.</value></data>
+  <data name="Assets.TexturesAdded" xml:space="preserve"><value>{0} textura(s) añadida(s).</value></data>
+  <data name="Models.Info" xml:space="preserve"><value>{0} ({1}, dirección 0x{2}): {3} triángulos, usa {4} texturas; el archivo tiene {5}. Elige el archivo correcto si los colores no cuadran.</value></data>
+  <data name="Snd.ExportEntry" xml:space="preserve"><value>Exportar entrada seleccionada...</value></data>
+  <data name="Models.Search" xml:space="preserve"><value>Buscar modelos (nombre o archivo)</value></data>
+  <data name="Models.Title" xml:space="preserve"><value>Modelos del juego</value></data>
+  <data name="Assets.AddTexture" xml:space="preserve"><value>Añadir textura (imagen, PVR, PVM)...</value></data>
+  <data name="Menu.GameModels" xml:space="preserve"><value>Modelos del _juego...</value></data>
+  <data name="Models.Used" xml:space="preserve"><value>&quot;{0}&quot; es ahora el modelo del DLC; se añadieron {1} texturas. El DLC ocupa {2} bloques.</value></data>
+  <data name="Assets.ModelHelp" xml:space="preserve"><value>Un DLC contiene UN solo modelo; todos los objetos de tipo Modelo lo usan, así que cambiarlo cambia todos. Un archivo de modelo es un buffer Ninja Basic comprimido con PRS en el formato del DLC (el mismo que escribe Exportar modelo). Los modelos del juego se copian al DLC con las texturas que usan y sustituyen al modelo actual.</value></data>
+  <data name="Assets.BrowseModels" xml:space="preserve"><value>Modelos del juego...</value></data>
+  <data name="Model.Textured" xml:space="preserve"><value>Con texturas</value></data>
+  <data name="Assets.ViewModel" xml:space="preserve"><value>Ver modelo en 3D</value></data>
+  <data name="Assets.TextureFiles" xml:space="preserve"><value>Imagenes y texturas PVR</value></data>
+  <data name="Assets.ModelRejected" xml:space="preserve"><value>El archivo no es un modelo de DLC válido: {0}</value></data>
+  <data name="Models.OverLimit" xml:space="preserve"><value>Eso supera los 200 bloques de una VMU.</value></data>
+  <data name="Models.NoGameData" xml:space="preserve"><value>Primero indica la carpeta de datos del juego (Archivo &gt; Ajustes).</value></data>
+  <data name="Models.Failed" xml:space="preserve"><value>No se puede mostrar {0}: {1}</value></data>
+  <data name="Assets.ModelImported" xml:space="preserve"><value>Modelo {0} importado ({1} triángulos).</value></data>
+  <data name="Snd.SelectEntry" xml:space="preserve"><value>Primero elige una entrada de la lista.</value></data>
+  <data name="Menu.Sky" xml:space="preserve"><value>Ci_elo</value></data>
+  <data name="Assets.ExportPvm" xml:space="preserve"><value>Exportar PVM...</value></data>
+  <data name="Model.Help" xml:space="preserve"><value>Arrastra con el botón izquierdo para girar el modelo, con el derecho o el central para desplazarlo, y usa la rueda para acercar o alejar. Restablecer vista vuelve al encuadre inicial.</value></data>
+  <data name="Assets.RemoveTexture" xml:space="preserve"><value>Quitar textura</value></data>
+  <data name="Model.Textures" xml:space="preserve"><value>{0} texturas del DLC aplicadas.</value></data>
+  <data name="Assets.ImportModel" xml:space="preserve"><value>Importar modelo (PRS)...</value></data>
+  <data name="Models.UseFailed" xml:space="preserve"><value>No se pudo usar el modelo: {0}</value></data>
+  <data name="Models.Use" xml:space="preserve"><value>Usar como modelo del DLC</value></data>
+  <data name="Assets.TextureRemoved" xml:space="preserve"><value>Textura #{0} quitada. Los modelos y sprites que usan texturas posteriores conservan su número antiguo; revísalos.</value></data>
+  <data name="Models.None" xml:space="preserve"><value>No se encontró ningún modelo del catalogo en la carpeta del juego.</value></data>
+  <data name="Snd.EntryOutOfRange" xml:space="preserve"><value>Esa entrada apunta fuera de los datos de sonido.</value></data>
+  <data name="Models.Count" xml:space="preserve"><value>{0} modelos. Elige uno para verlo.</value></data>
+  <data name="Models.Texture" xml:space="preserve"><value>Archivo de texturas (PRS con las texturas del modelo)</value></data>
+  <data name="Maps.Unparsed" xml:space="preserve"><value>{0} mapa(s) no se pudieron leer y están ocultos (ver el README).</value></data>
+  <data name="Snd.SaveWav" xml:space="preserve"><value>Guardar como WAV...</value></data>
+  <data name="Snd.AudioUnavailable" xml:space="preserve"><value>No hay salida de audio disponible: {0}</value></data>
+  <data name="Snd.Samples" xml:space="preserve"><value>Muestras (reproducir: seleccionar y pulsar Reproducir, o doble clic)</value></data>
+  <data name="Snd.Playing" xml:space="preserve"><value>Reproduciendo {0} ({1} s, {2} Hz)</value></data>
+  <data name="Snd.Stop" xml:space="preserve"><value>Parar</value></data>
+  <data name="Snd.AdxLabel" xml:space="preserve"><value>{0}: {1} can., {2} Hz, {3} s</value></data>
+  <data name="Snd.Play" xml:space="preserve"><value>Reproducir</value></data>
+  <data name="Snd.NotStored" xml:space="preserve"><value>no esta en este archivo</value></data>
+  <data name="Snd.DecodeFailed" xml:space="preserve"><value>No se pudo decodificar: {0}</value></data>
+  <data name="Snd.RateNote" xml:space="preserve"><value>El banco no guarda la frecuencia de muestreo, así que las muestras suenan a 44,1 kHz y pueden sonar más agudas o graves que en el juego. Cada muestra es una forma de onda de instrumento/efecto, no un ID de sonido del juego (esos son secuencias en los bancos SMSB). Requiere OpenAL: incluido en Windows, libopenal en Linux/macOS.</value></data>
+  <data name="Snd.SelectSample" xml:space="preserve"><value>Selecciona antes un sonido de la lista.</value></data>
+  <data name="Snd.Decoding" xml:space="preserve"><value>Decodificando...</value></data>
+  <data name="Snd.GameAudio" xml:space="preserve"><value>Audio del juego (SONICADV: bancos MLT y música ADX)</value></data>
+  <data name="Model.ResetView" xml:space="preserve"><value>Restablecer vista</value></data>
+  <data name="Models.ReplaceTitle" xml:space="preserve"><value>Sustituir el modelo del DLC?</value></data>
+  <data name="Models.ReplaceText" xml:space="preserve"><value>Este DLC ya tiene un modelo. "{0}" lo sustituira y todos los objetos Modelo del DLC usaran el nuevo. Continuar?</value></data>
+  <data name="Models.OneModelNote" xml:space="preserve"><value>Un DLC solo puede incluir un modelo. Usar un modelo del juego sustituye al actual y todos los objetos Modelo del DLC lo mostraran.</value></data>
+  <data name="Ctx.AddHere" xml:space="preserve"><value>Añadir objeto aquí</value></data>
+  <data name="Menu.Duplicate" xml:space="preserve"><value>D_uplicar objeto</value></data>
+  <data name="Ctx.Duplicate" xml:space="preserve"><value>Duplicar</value></data>
+  <data name="Status.Pasted" xml:space="preserve"><value>Objeto pegado.</value></data>
+  <data name="Status.Duplicated" xml:space="preserve"><value>Objeto duplicado.</value></data>
+  <data name="Menu.Paste" xml:space="preserve"><value>_Pegar objeto</value></data>
+  <data name="Status.Copied" xml:space="preserve"><value>Objeto copiado.</value></data>
+  <data name="Ctx.PasteHere" xml:space="preserve"><value>Pegar aquí</value></data>
+  <data name="Status.NothingSelected" xml:space="preserve"><value>Selecciona primero un objeto.</value></data>
+  <data name="Menu.Close" xml:space="preserve"><value>_Cerrar DLC</value></data>
+  <data name="Ctx.Copy" xml:space="preserve"><value>Copiar</value></data>
+  <data name="Ctx.Delete" xml:space="preserve"><value>Eliminar</value></data>
+  <data name="Status.ClosedDlc" xml:space="preserve"><value>DLC cerrado.</value></data>
+  <data name="Menu.Copy" xml:space="preserve"><value>_Copiar objeto</value></data>
+  <data name="Status.NothingToPaste" xml:space="preserve"><value>Aún no se ha copiado nada (selecciona un objeto y pulsa Ctrl+C).</value></data>
+  <data name="Snd.FromDlc" xml:space="preserve"><value>Reproduce el programa {1} del banco de sonido del DLC</value></data>
+  <data name="Snd.FromGame" xml:space="preserve"><value>Reproduce el programa {1} del archivo del juego {0}</value></data>
+  <data name="Snd.Fail.UnsupportedBank" xml:space="preserve"><value>No se puede reproducir: {0} no es un banco de sonido conocido (0-8 son bancos de efectos, 15 es música)</value></data>
+  <data name="Snd.Fail.BankNotLoaded" xml:space="preserve"><value>No se puede reproducir: el banco no está en el MLT del DLC ni en el archivo del juego de este mapa ({0})</value></data>
+  <data name="Snd.Fail.IdOutOfRange" xml:space="preserve"><value>No se puede reproducir: el id de sonido está fuera de rango ({0})</value></data>
+  <data name="Snd.Fail.NoSample" xml:space="preserve"><value>No se puede reproducir: el sonido no usa ninguna muestra legible ({0})</value></data>
+  <data name="Snd.Fail.Unreadable" xml:space="preserve"><value>No se puede reproducir: no se pudo leer el banco de sonido ({0})</value></data>
+  <data name="Menu.PlaySoundOnSelect" xml:space="preserve"><value>_Reproducir sonido al seleccionar un objeto</value></data>
+  <data name="Menu.SetObjects" xml:space="preserve"><value>Mostrar _objetos del juego (SET)</value></data>
+  <data name="Menu.SetCharacter" xml:space="preserve"><value>Personaje del archivo _SET</value></data>
+  <data name="Set.Char.Sonic" xml:space="preserve"><value>Sonic</value></data>
+  <data name="Set.Char.Tails" xml:space="preserve"><value>Tails</value></data>
+  <data name="Set.Char.Knuckles" xml:space="preserve"><value>Knuckles</value></data>
+  <data name="Set.Char.Amy" xml:space="preserve"><value>Amy</value></data>
+  <data name="Set.Char.Big" xml:space="preserve"><value>Big</value></data>
+  <data name="Set.Char.Gamma" xml:space="preserve"><value>Gamma</value></data>
+  <data name="Status.SetObjects" xml:space="preserve"><value>Objetos del juego: {0} dibujados, {1} marcadores</value></data>
+  <data name="Status.SetObjectsNone" xml:space="preserve"><value>Este mapa no tiene objetos del juego (archivo SET) para ese personaje.</value></data>
+  <data name="Status.SetObjectsFailed" xml:space="preserve"><value>No se pudieron cargar los objetos del juego: {0}</value></data>
+  <data name="Viewport.Speed" xml:space="preserve"><value>Velocidad {0:0} u/s (x{1:0.0#})</value></data>
+  <data name="Status.Speed" xml:space="preserve"><value>Velocidad de cámara {0:0} unidades/s (escala x{1:0.0#}, guardada).</value></data>
+  <data name="Status.NoGround" xml:space="preserve"><value>No hay suelo debajo del objeto seleccionado.</value></data>
+  <data name="Status.Dropped" xml:space="preserve"><value>Objeto colocado en el suelo.</value></data>
+  <data name="Menu.SnapGrid" xml:space="preserve"><value>Ajustar a _rejilla</value></data>
+  <data name="Menu.SnapGridOff" xml:space="preserve"><value>No</value></data>
+  <data name="Menu.SnapGridSize" xml:space="preserve"><value>{0:0} unidades</value></data>
+  <data name="Menu.Help" xml:space="preserve"><value>A_yuda</value></data>
+  <data name="Menu.Controls" xml:space="preserve"><value>_Controles</value></data>
+  <data name="Help.Controls.Title" xml:space="preserve"><value>Controles del visor</value></data>
+  <data name="Help.Controls.Body" xml:space="preserve"><value>CÁMARA (libre)
+  Arrastrar con el izquierdo sobre el mapa: mover el mapa (el punto agarrado sigue bajo el cursor)
+  Arrastrar con el derecho: orbitar alrededor del punto bajo el cursor
+  Arrastrar con el central: desplazar
+  Rueda: zoom hacia el cursor
+  Doble clic en el mapa: volar a ese punto
+  W A S D / flechas: volar, Q / E: bajar / subir
+  Mayús: rápido (x4), Ctrl: lento (x0,25)
+  [ y ] (o - y +): más lento / más rápido (se guarda)
+  F: enfocar la selección (doble clic en la lista de objetos hace lo mismo)
+  F1 cámara libre, F2 vista de personaje
+
+OBJETOS
+  Clic izquierdo: seleccionar
+  Arrastrar un objeto con el izquierdo: deslizarlo por el suelo manteniendo su altura sobre él
+  Mayús al deslizar: mantener la altura, mover en el plano horizontal
+  Flechas y cuadrados del gizmo: mover en uno o dos ejes (G = herramienta mover)
+  R = anillos de rotación: arrastra un anillo para girar el objeto en X, Y o Z (Mayús o Ver &gt; Ajustar rotación a 15°); los campos Rotación de la pestaña Objeto editan los mismos ángulos
+  Alinear a la superficie (barra): al arrastrar, colocar y pegar, el eje vertical del objeto se gira hacia el suelo, pared, rampa o techo bajo el cursor; Alt lo invierte en un gesto
+  Clic derecho > Restablecer rotación (también un botón en la pestaña Objeto)
+  Fin: dejar caer el objeto seleccionado al suelo
+  Clic derecho: menú (copiar, pegar aquí, duplicar, eliminar, añadir aquí)
+  Ctrl+C / Ctrl+V / Ctrl+D, Supr, Insert (añadir en el cursor)
+  Botón Añadir: modo colocación con vista previa; cada clic izquierdo coloca uno, Esc o clic derecho termina. También puedes arrastrar el botón Añadir al mapa.
+  Ver &gt; Ajustar a rejilla: 10 / 50 / 100 unidades
+
+VISTA DE PERSONAJE
+  WASD andar (Mayús correr, Ctrl lento), arrastrar con el derecho gira la cámara, rueda distancia, Ctrl+clic coloca al personaje</value></data>
+  <data name="Menu.About" xml:space="preserve"><value>_Acerca de...</value></data>
+  <data name="About.Title" xml:space="preserve"><value>Acerca de SA1 DLC Editor</value></data>
+  <data name="About.Version" xml:space="preserve"><value>Versión {0}</value></data>
+  <data name="About.Author" xml:space="preserve"><value>Hecho por Neoblast para dreamcast.es</value></data>
+  <data name="About.Thanks.Title" xml:space="preserve"><value>Special thanks to everyone in the SA modding community:</value></data>
+  <data name="About.Community" xml:space="preserve"><value>Esta herramienta no habría sido posible sin toda la información de la comunidad, SA Tools y los colaboradores de SA Tools. Gracias también al Discord de X-Hax, a los autores de la SADX Modding Guide, a Sonic Retro, a los autores del add-on de Sonic Adventure para Blender y a todos los que han preservado y documentado los DLC originales de Dreamcast.</value></data>
+  <data name="About.Disclaimer" xml:space="preserve"><value>Herramienta hecha por fans, sin ánimo de lucro. Sonic Adventure y Sonic the Hedgehog son marcas de SEGA. No incluye datos del juego; necesitas tu propia copia.</value></data>
+  <data name="Models.NoTexturesText" xml:space="preserve"><value>Este modelo usa {0} texturas, pero no hay seleccionado un archivo de texturas con suficientes, así que no se puede añadir ninguna. ¿Usar el modelo de todos modos? Usará las texturas que ya tenga el DLC con los mismos números.</value></data>
+  <data name="Dialog.Cancel" xml:space="preserve"><value>Cancelar</value></data>
+  <data name="Models.AddTexturesText" xml:space="preserve"><value>Este modelo usa {0} texturas de {1}. ¿Añadirlas también a las texturas del DLC? (unos {2} bloques más de VMU antes de comprimir). Sin ellas el modelo usará las texturas que ya tenga el DLC con los mismos números.</value></data>
+  <data name="Models.TexturesTitle" xml:space="preserve"><value>Texturas del modelo</value></data>
+  <data name="Models.ModelOnly" xml:space="preserve"><value>Solo el modelo</value></data>
+  <data name="Models.AddTextures" xml:space="preserve"><value>Añadir modelo y texturas</value></data>
+  <data name="Models.NoTexture" xml:space="preserve"><value>(sin textura)</value></data>
+  <data name="Models.TextureSearch" xml:space="preserve"><value>Filtrar archivos de texturas</value></data>
+  <data name="Menu.WriteEmblemSave" xml:space="preserve"><value>Escribir un save de 130 emblemas de SA1 en una VMU...</value></data>
+  <data name="Menu.InjectDlc" xml:space="preserve"><value>Inyectar el DLC actual en una VMU...</value></data>
+  <data name="Menu.CaptureTemplate" xml:space="preserve"><value>Capturar el save de 130 emblemas de una VMU...</value></data>
+  <data name="Vmu.FileType" xml:space="preserve"><value>Imagen de VMU (.bin, .vmu)</value></data>
+  <data name="Vmu.EmblemTitle" xml:space="preserve"><value>Escribir un save de 130 emblemas</value></data>
+  <data name="Vmu.CaptureTitle" xml:space="preserve"><value>Capturar el save de 130 emblemas</value></data>
+  <data name="Vmu.InjectTitle" xml:space="preserve"><value>Inyectar el DLC en una VMU</value></data>
+  <data name="Vmu.NoTemplate" xml:space="preserve"><value>Todavía no se ha capturado el save de 130 emblemas. Elige la imagen de VMU que contiene tu save (por ejemplo vmu_save_A1.bin de Flycast). El save se copia a la carpeta de datos del editor y esa VMU no se modifica. ¿Continuar?</value></data>
+  <data name="Vmu.TemplateBad" xml:space="preserve"><value>El save capturado en {0} no se puede usar: {1}</value></data>
+  <data name="Vmu.BadImage" xml:space="preserve"><value>{0} no es una imagen de VMU válida: {1}</value></data>
+  <data name="Vmu.NoSave" xml:space="preserve"><value>No hay ningún archivo {0} en {1}. Archivos de esa VMU (bloques):
+{2}</value></data>
+  <data name="Vmu.Captured" xml:space="preserve"><value>Guardado {0} ({1} bloques) como plantilla de 130 emblemas:
+{2}</value></data>
+  <data name="Vmu.FlycastRunning" xml:space="preserve"><value>Flycast está en marcha. Mantiene la VMU en memoria y sobrescribiría el cambio, así que no se ha escrito nada. Cierra Flycast e inténtalo de nuevo.</value></data>
+  <data name="Vmu.ReplaceSave" xml:space="preserve"><value>Esta VMU ya tiene un save {0}. Escribir la plantilla lo reemplaza. Antes se hace una copia de seguridad de la VMU. ¿Continuar?</value></data>
+  <data name="Vmu.Full" xml:space="preserve"><value>No hay espacio suficiente en esta VMU: hacen falta {0} bloques y hay {1} libres. Archivos (bloques):
+{2}
+
+Borra uno (por ejemplo un DLC antiguo) en el gestor de VMU de Flycast e inténtalo de nuevo. No se ha escrito nada.</value></data>
+  <data name="Vmu.InjectConfirm" xml:space="preserve"><value>¿Escribir {0} en {4}?
+
+Necesita {1} bloques. Hay {2} libres y {3} usados. Antes se hace una copia de seguridad de la VMU.</value></data>
+  <data name="Vmu.ReplaceDlc" xml:space="preserve"><value>La VMU ya tiene un archivo llamado {0} ({1} bloques). Se reemplazará.</value></data>
+  <data name="Vmu.SaveWritten" xml:space="preserve"><value>Escrito: {0}.</value></data>
+  <data name="Vmu.DlcWritten" xml:space="preserve"><value>Escrito: {0} ({1} bloques). Ahora hay {2} bloques libres.</value></data>
+  <data name="Vmu.Done" xml:space="preserve"><value>VMU: {0}
+Copia de seguridad: {1}</value></data>
+  <data name="Vmu.WriteFailed" xml:space="preserve"><value>No se ha modificado la VMU: {0}</value></data>
+  <data name="Vmu.LaunchFlycast" xml:space="preserve"><value>Iniciar Flycast</value></data>
+  <data name="Vmu.Close" xml:space="preserve"><value>Cerrar</value></data>
+  <data name="Vmu.JapaneseNumberText" xml:space="preserve"><value>El DLC se escribiría como {0}. Los ID menores que 200 son solo de Japón, así que el juego mostrará los mensajes solo en japonés. ¿Usar {1} en su lugar?</value></data>
+  <data name="Set.FileNumberHint" xml:space="preserve"><value>El juego encuentra el DLC por su nombre de archivo en la tarjeta de memoria, SONICADV_ + este ID con 3 cifras, y el mismo ID se guarda dentro del archivo (va en los datos de subida de los retos con tiempo). Los ID 0-199 están reservados para DLC solo de Japón: con ellos el juego muestra los mensajes solo en japonés. Si un .vms guarda el ID 0, se usa el número de su .vmi.</value></data>
+  <data name="Set.FileNumberJapanese" xml:space="preserve"><value>Este ID es menor que 200 (rango solo de Japón), pero el DLC tiene texto en otros idiomas: el juego solo mostrará los mensajes en japonés. Usa un ID de 200 o más (los originales usan 5xx, por ejemplo 520).</value></data>
+  <data name="Vmu.JapaneseNumberTitle" xml:space="preserve"><value>ID de DLC solo de Japón</value></data>
+  <data name="Menu.VmuManager" xml:space="preserve"><value>_Gestor de VMU...</value></data>
+  <data name="VmuMgr.Title" xml:space="preserve"><value>Gestor de VMU</value></data>
+  <data name="VmuMgr.Pick" xml:space="preserve"><value>Elegir VMU (.bin)...</value></data>
+  <data name="VmuMgr.Reload" xml:space="preserve"><value>Recargar</value></data>
+  <data name="VmuMgr.Inject" xml:space="preserve"><value>Inyectar el DLC abierto</value></data>
+  <data name="VmuMgr.Delete" xml:space="preserve"><value>Borrar seleccionado</value></data>
+  <data name="VmuMgr.NoImage" xml:space="preserve"><value>Elige una imagen de VMU (en Flycast: data\vmu_save_A1.bin).</value></data>
+  <data name="VmuMgr.Summary" xml:space="preserve"><value>{0} archivos, {1} bloques usados, {2} libres</value></data>
+  <data name="VmuMgr.Blocks" xml:space="preserve"><value>bloques</value></data>
+  <data name="VmuMgr.KindSave" xml:space="preserve"><value>Partida de Sonic Adventure</value></data>
+  <data name="VmuMgr.KindDlc" xml:space="preserve"><value>DLC: {0}</value></data>
+  <data name="VmuMgr.KindGame" xml:space="preserve"><value>Juego de VMU</value></data>
+  <data name="VmuMgr.KindData" xml:space="preserve"><value>datos</value></data>
+  <data name="VmuMgr.InfoFile" xml:space="preserve"><value>Archivo {0}
+{1} bloques, primer bloque {2}, tipo {3}
+Fecha {4}</value></data>
+  <data name="VmuMgr.InfoSave" xml:space="preserve"><value>Partida de Sonic Adventure (emblemas, opciones, récords).</value></data>
+  <data name="VmuMgr.InfoDlc" xml:space="preserve"><value>Título: {0}
+Descripción: {1}
+Aplicación: {2}
+ID en el archivo: {3}   Número de archivo: {4}
+Región: {5}
+Personajes: {6}
+Objetos: {7} en {8}
+Texturas: {9}   Sonidos: {10}   Modelo: {11}
+Mensajes: {12}</value></data>
+  <data name="VmuMgr.FirstMessage" xml:space="preserve"><value>Primer mensaje:</value></data>
+  <data name="Vmu.DeleteTitle" xml:space="preserve"><value>Borrar de la VMU</value></data>
+  <data name="Vmu.DeleteConfirm" xml:space="preserve"><value>¿Borrar {0} ({1} bloques) de {2}? Antes se hace una copia de seguridad de la VMU.</value></data>
+  <data name="Vmu.DeleteSaveWarning" xml:space="preserve"><value>Es la partida de Sonic Adventure: se perderán los emblemas y el progreso de esta VMU.</value></data>
+  <data name="Vmu.Deleted" xml:space="preserve"><value>{0} borrado. Bloques libres: {1}.</value></data>
+  <data name="Menu.AlignSurface" xml:space="preserve"><value>Alinear a la superficie</value></data>
+  <data name="Menu.SnapRotation" xml:space="preserve"><value>Ajustar rotación a 15°</value></data>
+  <data name="Tool.Move" xml:space="preserve"><value>Mover (G)</value></data>
+  <data name="Tool.Rotate" xml:space="preserve"><value>Rotar (R)</value></data>
+  <data name="Tip.SnapGround" xml:space="preserve"><value>Los objetos arrastrados se quedan sobre el suelo que tienen debajo.</value></data>
+  <data name="Tip.AlignSurface" xml:space="preserve"><value>Si está activo, al arrastrar, colocar o pegar un objeto se gira para que su eje vertical (el frente de un sprite) siga la superficie bajo el cursor: suelo, pared, rampa o techo. El objeto queda apoyado en la superficie y conserva su orientación. Mantén Alt para invertirlo en un arrastre o clic. Mayús (altura fija) nunca alinea.</value></data>
+  <data name="Tip.ToolMove" xml:space="preserve"><value>Gizmo de mover: flechas y cuadrados (G)</value></data>
+  <data name="Tip.ToolRotate" xml:space="preserve"><value>Anillos de rotación X, Y y Z (R). W y E mueven la cámara, por eso las herramientas usan G y R.</value></data>
+  <data name="Tip.SnapRotation" xml:space="preserve"><value>Los anillos saltan de 15 en 15 grados (si está desactivado, mantén Mayús al arrastrar un anillo).</value></data>
+  <data name="Ctx.ResetRotation" xml:space="preserve"><value>Restablecer rotación</value></data>
+  <data name="Insp.ResetRotation" xml:space="preserve"><value>Restablecer rotación</value></data>
+  <data name="Status.RotationReset" xml:space="preserve"><value>Rotación restablecida a 0, 0, 0.</value></data>
+  <data name="Snd.FromMusic" xml:space="preserve"><value>Reproduce la música del juego {0} (banco 15)</value></data>
+  <data name="Snd.Fail.StopsMusic" xml:space="preserve"><value>No es un sonido: el banco 15, id 110, detiene la música del nivel</value></data>
+  <data name="Snd.Fail.MusicFileMissing" xml:space="preserve"><value>No se puede reproducir: el archivo de música {0} no está en la carpeta del juego</value></data>
+  <data name="About.License" xml:space="preserve"><value>Software libre: GNU General Public License v3.0 o posterior. Copyright (c) Neoblast / dreamcast.es. Los avisos de terceros están en THIRD-PARTY-NOTICES.txt.</value></data>
+</root>

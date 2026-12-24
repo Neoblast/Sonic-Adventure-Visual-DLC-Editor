@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SA1DLC.Formats</RootNamespace>
+    <AssemblyName>SA1DLC.Formats</AssemblyName>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\SA1DLC.Core\SA1DLC.Core.csproj" />
+    <EmbeddedResource Include="GameData\ModelCatalog.tsv" LogicalName="ModelCatalog.tsv" />
+    <EmbeddedResource Include="GameData\LandTables.tsv" LogicalName="LandTables.tsv" />
+    <EmbeddedResource Include="GameData\ObjectLists.tsv" LogicalName="ObjectLists.tsv" />
+    <EmbeddedResource Include="GameData\SetObjectModels.tsv" LogicalName="SetObjectModels.tsv" />
+  </ItemGroup>
+</Project>

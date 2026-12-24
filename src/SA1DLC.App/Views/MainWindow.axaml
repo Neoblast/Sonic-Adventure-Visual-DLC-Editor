@@ -1,0 +1,147 @@
+<!--
+  SA1 DLC Editor - an editor for Sonic Adventure (Dreamcast) DLC.
+  Author: Neoblast, for dreamcast.es (https://dreamcast.es).
+
+  Built on the knowledge shared by the Sonic Adventure modding community and
+  the SA Tools team (X-Hax) and its contributors. Thank you all.
+  Licensed under the GNU General Public License v3.0 or later (see LICENSE).
+  Not affiliated with SEGA. Sonic Adventure is a trademark of SEGA.
+-->
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:loc="using:SA1DLC.App.Localization"
+        xmlns:v="using:SA1DLC.App.Views"
+        x:Class="SA1DLC.App.Views.MainWindow"
+        Title="{loc:T App.Title}" Width="1480" Height="860" MinWidth="900" MinHeight="520">
+  <DockPanel>
+    <Menu DockPanel.Dock="Top">
+      <MenuItem Header="{loc:T Menu.File}">
+        <MenuItem Name="NewItem" Header="{loc:T Menu.New}" HotKey="Ctrl+N" InputGesture="Ctrl+N" />
+        <MenuItem Name="OpenItem" Header="{loc:T Menu.Open}" HotKey="Ctrl+O" InputGesture="Ctrl+O" />
+        <MenuItem Name="SaveItem" Header="{loc:T Menu.Save}" HotKey="Ctrl+S" InputGesture="Ctrl+S" />
+        <MenuItem Name="SaveAsItem" Header="{loc:T Menu.SaveAs}" />
+        <MenuItem Name="CloseItem" Header="{loc:T Menu.Close}" />
+        <Separator />
+        <MenuItem Name="ExportItem" Header="{loc:T Menu.Export}" HotKey="Ctrl+E" InputGesture="Ctrl+E" />
+        <MenuItem Name="SettingsItem" Header="{loc:T Menu.Settings}" />
+        <Separator />
+        <MenuItem Name="ExitItem" Header="{loc:T Menu.Exit}" />
+      </MenuItem>
+      <MenuItem Header="{loc:T Menu.Edit}">
+        <MenuItem Name="UndoItem" Header="{loc:T Menu.Undo}" HotKey="Ctrl+Z" InputGesture="Ctrl+Z" />
+        <MenuItem Name="RedoItem" Header="{loc:T Menu.Redo}" HotKey="Ctrl+Y" InputGesture="Ctrl+Y" />
+        <Separator />
+        <MenuItem Name="CopyItem" Header="{loc:T Menu.Copy}" InputGesture="Ctrl+C" />
+        <MenuItem Name="PasteItem" Header="{loc:T Menu.Paste}" InputGesture="Ctrl+V" />
+        <MenuItem Name="DuplicateItem" Header="{loc:T Menu.Duplicate}" InputGesture="Ctrl+D" />
+        <MenuItem Name="DeleteItem" Header="{loc:T Menu.Delete}" InputGesture="Delete" />
+        <MenuItem Name="AddItem" Header="{loc:T Menu.AddAtCursor}" InputGesture="Insert" />
+      </MenuItem>
+      <MenuItem Header="{loc:T Menu.View}">
+        <MenuItem Name="TexturesItem" Header="{loc:T Menu.Textures}" ToggleType="CheckBox" />
+        <MenuItem Name="CullingItem" Header="{loc:T Menu.Culling}" ToggleType="CheckBox" IsChecked="False" />
+        <MenuItem Name="SkyItem" Header="{loc:T Menu.Sky}" ToggleType="CheckBox" />
+        <MenuItem Name="AnimateItem" Header="{loc:T Menu.Animate}" ToggleType="CheckBox" />
+      <MenuItem Name="PlaySoundItem" Header="{loc:T Menu.PlaySoundOnSelect}" ToggleType="CheckBox" />
+        <MenuItem Name="SetObjectsItem" Header="{loc:T Menu.SetObjects}" ToggleType="CheckBox" />
+        <MenuItem Name="SetCharacterMenu" Header="{loc:T Menu.SetCharacter}" />
+        <MenuItem Name="SnapGridMenu" Header="{loc:T Menu.SnapGrid}" />
+        <MenuItem Name="SnapRotItem" Header="{loc:T Menu.SnapRotation}" ToggleType="CheckBox" ToolTip.Tip="{loc:T Tip.SnapRotation}" />
+        <Separator />
+        <MenuItem Name="CamFlyItem" Header="{loc:T Cam.Fly}" ToggleType="Radio" GroupName="cam" IsChecked="True" HotKey="F1" InputGesture="F1" />
+        <MenuItem Name="CamCharItem" Header="{loc:T Cam.Character}" ToggleType="Radio" GroupName="cam" HotKey="F2" InputGesture="F2" />
+        <MenuItem Name="CharacterMenu" Header="{loc:T Cam.CharacterMenu}" />
+        <MenuItem Name="PlaceAtObjectItem" Header="{loc:T Cam.PlaceAtObject}" />
+        <MenuItem Name="PlaceAtCenterItem" Header="{loc:T Cam.PlaceAtCenter}" />
+      </MenuItem>
+      <MenuItem Header="{loc:T Menu.Tools}">
+        <MenuItem Name="GameModelsItem" Header="{loc:T Menu.GameModels}" />
+        <Separator />
+        <MenuItem Name="RunFlycastItem" Header="{loc:T Menu.RunFlycast}" HotKey="F5" InputGesture="F5" />
+        <MenuItem Name="FlycastSettingsItem" Header="{loc:T Menu.FlycastSettings}" />
+        <Separator />
+        <MenuItem Name="VmuManagerItem" Header="{loc:T Menu.VmuManager}" />
+        <MenuItem Name="WriteEmblemSaveItem" Header="{loc:T Menu.WriteEmblemSave}" />
+        <MenuItem Name="InjectDlcItem" Header="{loc:T Menu.InjectDlc}" />
+        <MenuItem Name="CaptureTemplateItem" Header="{loc:T Menu.CaptureTemplate}" />
+      </MenuItem>
+      <MenuItem Header="{loc:T Menu.Help}">
+        <MenuItem Name="ControlsItem" Header="{loc:T Menu.Controls}" HotKey="F12" InputGesture="F12" />
+        <Separator />
+        <MenuItem Name="AboutItem" Header="{loc:T Menu.About}" />
+      </MenuItem>
+    </Menu>
+    <Border DockPanel.Dock="Bottom" Padding="8,4" Background="#202020">
+      <Grid ColumnDefinitions="*,Auto,Auto,Auto">
+        <TextBlock Name="StatusText" Grid.Column="0" TextTrimming="CharacterEllipsis" />
+        <TextBlock Name="BlocksText" Grid.Column="1" Margin="0,0,16,0" FontWeight="Bold" />
+        <TextBlock Name="VersionText" Grid.Column="2" Margin="0,0,16,0" />
+        <TextBlock Name="CameraText" Grid.Column="3" MinWidth="260" />
+      </Grid>
+    </Border>
+    <Border DockPanel.Dock="Top" Padding="8,4" Background="#2A2A2A">
+      <StackPanel Orientation="Horizontal" Spacing="8">
+        <TextBlock Name="DlcText" VerticalAlignment="Center" MinWidth="260" />
+        <TextBlock Text="{loc:T Toolbar.Add}" VerticalAlignment="Center" Margin="12,0,0,0" />
+        <ComboBox Name="AddTypeBox" Width="150" SelectedIndex="0" />
+        <ComboBox Name="AddPresetBox" Width="150" SelectedIndex="0" />
+        <Button Name="AddButton" Content="{loc:T Toolbar.AddButton}" />
+        <Button Name="DeleteButton" Content="{loc:T Toolbar.Delete}" />
+        <Button Name="UndoButton" Content="{loc:T Menu.Undo}" />
+        <Button Name="RedoButton" Content="{loc:T Menu.Redo}" />
+        <CheckBox Name="ShowDlcCheck" Content="{loc:T Menu.ShowDlc}" IsChecked="True" />
+        <CheckBox Name="SnapCheck" Content="{loc:T Menu.Snap}" ToolTip.Tip="{loc:T Tip.SnapGround}" />
+        <CheckBox Name="AlignCheck" Content="{loc:T Menu.AlignSurface}" ToolTip.Tip="{loc:T Tip.AlignSurface}" />
+        <ToggleButton Name="MoveToolButton" Content="{loc:T Tool.Move}" IsChecked="True" ToolTip.Tip="{loc:T Tip.ToolMove}" />
+        <ToggleButton Name="RotateToolButton" Content="{loc:T Tool.Rotate}" ToolTip.Tip="{loc:T Tip.ToolRotate}" />
+      </StackPanel>
+    </Border>
+    <Grid ColumnDefinitions="300,Auto,*,Auto,330">
+      <Grid Grid.Column="0" RowDefinitions="*,Auto,*">
+        <DockPanel Grid.Row="0">
+          <TextBlock DockPanel.Dock="Top" Margin="8,6" FontWeight="Bold" Text="{loc:T Maps.Header}" />
+          <TextBlock DockPanel.Dock="Bottom" Margin="8,4" Name="CheckingText" Foreground="Gray" IsVisible="False" Text="{loc:T Maps.Checking}" />
+          <TreeView Name="MapTree">
+            <TreeView.ItemTemplate>
+              <TreeDataTemplate ItemsSource="{Binding Children}">
+                <TextBlock Text="{Binding Header}" />
+              </TreeDataTemplate>
+            </TreeView.ItemTemplate>
+          </TreeView>
+        </DockPanel>
+        <GridSplitter Grid.Row="1" Height="4" HorizontalAlignment="Stretch" />
+        <DockPanel Grid.Row="2">
+          <TextBlock DockPanel.Dock="Top" Margin="8,6" FontWeight="Bold" Text="{loc:T Objects.Header}" />
+          <ListBox Name="ObjectList">
+            <ListBox.ItemTemplate>
+              <DataTemplate>
+                <TextBlock Text="{Binding Text}" Opacity="{Binding Opacity}" FontWeight="{Binding Weight}" TextTrimming="CharacterEllipsis" />
+              </DataTemplate>
+            </ListBox.ItemTemplate>
+          </ListBox>
+        </DockPanel>
+      </Grid>
+      <GridSplitter Grid.Column="1" Width="4" />
+      <Grid Grid.Column="2">
+        <v:MapViewport Name="Viewport" />
+        <TextBlock Name="HintText" Margin="10,10,200,10" VerticalAlignment="Top" HorizontalAlignment="Left" IsHitTestVisible="False" Foreground="White" TextWrapping="Wrap" />
+        <Border VerticalAlignment="Top" HorizontalAlignment="Right" Margin="10" Padding="8,3" CornerRadius="4" Background="#A0000000" IsHitTestVisible="False"><TextBlock Name="SpeedText" Foreground="White" /></Border>
+        <Border Name="MessageBubble" IsVisible="False" IsHitTestVisible="False" VerticalAlignment="Bottom" HorizontalAlignment="Center" Margin="0,0,0,40" Padding="18,10" CornerRadius="8" MaxWidth="560" Background="#E0101830" BorderBrush="White" BorderThickness="2">
+          <TextBlock Name="MessageBubbleText" Foreground="White" FontSize="15" TextWrapping="Wrap" />
+        </Border>
+        <TextBlock Name="NoMapText" HorizontalAlignment="Center" VerticalAlignment="Center" IsHitTestVisible="False" Foreground="White" Text="{loc:T Viewport.NoMap}" />
+      </Grid>
+      <GridSplitter Grid.Column="3" Width="4" />
+      <TabControl Grid.Column="4" Name="SideTabs">
+        <TabItem Header="{loc:T Tab.Object}"><v:ObjectInspector Name="Inspector" /></TabItem>
+        <TabItem Header="{loc:T Tab.Messages}"><v:MessagesPanel Name="MessagesTab" /></TabItem>
+        <TabItem Header="{loc:T Tab.Sound}"><v:SoundPanel Name="SoundTab" /></TabItem>
+        <TabItem Header="{loc:T Tab.Assets}"><v:AssetsPanel Name="AssetsTab" /></TabItem>
+        <TabItem Header="{loc:T Tab.Settings}"><v:SettingsPanel Name="SettingsTab" /></TabItem>
+      </TabControl>
+    </Grid>
+  </DockPanel>
+</Window>
+
+
+

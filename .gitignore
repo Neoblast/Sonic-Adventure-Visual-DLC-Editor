@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+publish/
+artifacts/
+*.nupkg
+
+# IDE / user files
+.vs/
+.idea/
+*.user
+*.suo
+*.rsuser
+
+# Local data: never commit game files, VMU images or captured saves
+*.vmu
+*.vmufile
+*.bak
+*.gdi
+
+# OS
+Thumbs.db
+.DS_Store

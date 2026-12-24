@@ -1,0 +1,6 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SA1DLC.Core</RootNamespace>
+    <AssemblyName>SA1DLC.Core</AssemblyName>
+  </PropertyGroup>
+</Project>

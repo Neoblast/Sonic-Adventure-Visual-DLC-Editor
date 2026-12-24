@@ -1,0 +1,13 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <RootNamespace>SA1DLC.Rendering</RootNamespace>
+    <AssemblyName>SA1DLC.Rendering</AssemblyName>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Silk.NET.OpenGL" Version="2.22.0" />
+    <ProjectReference Include="..\SA1DLC.Formats\SA1DLC.Formats.csproj" />
+  </ItemGroup>
+</Project>
+
+
